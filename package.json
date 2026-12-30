@@ -1,0 +1,20 @@
+{
+  "name": "desi-brain-box",
+  "version": "1.0.0",
+  "description": "Desi Brain Box — 100% Offline 5-in-1 Indian Puzzle Arcade wrapped with Capacitor for Android WebView",
+  "main": "www/index.html",
+  "scripts": {
+    "sync:web": "mkdir -p www && cp index.html www/index.html",
+    "cap:add": "npx cap add android",
+    "cap:copy": "npx cap copy android",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  },
+  "private": true
+}
